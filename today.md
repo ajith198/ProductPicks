@@ -1,14 +1,14 @@
-# Today — 2026-11-28
+# Today — 2026-11-29
 
 ## New post
 
-1. "[Best Cycling Gloves for Road and Commuter Riders in 2026](/sports/buying-guides/best-cycling-gloves-for-road-and-commuter-riders/)" (Sports / Cycling)
+1. "[Best Lacrosse Sticks for Beginners in 2026](/sports/buying-guides/best-lacrosse-sticks-for-beginners/)" (Sports / Lacrosse — new subcategory)
 
-Cycling has been covered from the helmet, lock, light, and smart-trainer angle, but gloves — worn on essentially every ride — were a clear gap. Covers the half-finger vs. full-finger decision, why gel padding placement matters more than raw thickness, palm material trade-offs (synthetic vs. leather), fit/sizing caveats across brands, and touchscreen-compatible fingertips for commuters. Picks span the budget INBIKE 5mm Gel Padded (~$19-26), the mid-tier Giro Bravo Gel (~$15-30 depending on short vs. long finger and sale pricing), the premium Pearl Izumi Elite Gel Full-Finger (~$37-45), and the classic-leather Lizard Skins Aramus for riders who prefer leather over gel. All prices are approximate, pulled from current Giro, Pearl Izumi, Walmart, and other retailer listings found via search — see the post's "verify before you buy" section.
+Lacrosse hadn't been covered on the site yet, despite being one of the fastest-growing youth sports and a strong evergreen buyer-intent fit. The post leads with the two things beginners most often get wrong: buying a stick "to grow into" (the #1 cited mistake across coaching/retailer sources), and not realizing men's and women's lacrosse sticks are genuinely different products built to different rules (pocket style, legal length, mesh vs. no-mesh) rather than a cosmetic variant of the same stick. It also covers complete-stick-vs-build-your-own, the ball-above-the-sidewall pocket-legality test, and position-specific length/head differences. Picks span both games: the budget STX Stallion 200 and mid/upper Maverik Critik Alloy and Maverik Tactik 2.0 Alloy on the men's/boys' side, and the STX Exult 200 (budget) and STX Fortress 300 (beginner-intermediate defense) on the women's/girls' side. Pricing is approximate, pulled from STX.com, Academy Sports, Dick's Sporting Goods, Lacrosse Unlimited, Sportstop, and Lax.com listings found via search — none of it was confirmed directly on Amazon, so the post explicitly tells readers to verify current price and the exact length/position variant on the live listing before buying. A couple of beginner-recommended products (Franklin Sports Ambush, STX Shield 100 goalie stick) were deliberately left out of the picks because no reliable current price could be found for them.
 
 ## Post count
 
-**154** posts published in `_posts/`.
+**155** posts published in `_posts/`.
 
 ## Outstanding one-time human steps
 
@@ -16,4 +16,4 @@ Cycling has been covered from the helmet, lock, light, and smart-trainer angle, 
 2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now — both applications require identity/tax information only you can provide.
 3. **No Amazon Associates tracking ID yet.** All affiliate links still use the placeholder `AMAZON_AFFILIATE_LINK_PLACEHOLDER` (see `config/affiliate.md`). Once approved, add your real tracking ID there and future posts will pick it up automatically — old posts won't be retroactively edited. This reminder will stop once you confirm approval and set a real ID.
 
-Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run opened a new subtopic within an already-active Sports/Cycling subcategory (gloves, following up on the July helmets/locks/lights and October smart-trainer posts) rather than a new subcategory, since gloves are a near-universal cycling accessory that hadn't been covered yet.
+Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run opened a new Sports subcategory (Lacrosse) rather than extending an existing one, since lacrosse had no coverage at all despite being a strong fit (clear buyer intent, no Amazon-restricted categories, deep evergreen runway across men's/women's/youth and position-specific gear).
