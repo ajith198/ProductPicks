@@ -2,4 +2,4 @@
 
 See [`today.md`](today.md) for the full daily summary.
 
-**Latest post:** "[Best Volleyball Shoes for Indoor Court Players in 2026](_posts/2026-12-01-best-volleyball-shoes-for-indoor-court-players.md)" — published 2026-12-01.
+**Latest post:** "[Best Recurve Bows for Beginners in 2026](_posts/2026-12-02-best-recurve-bows-for-beginners.md)" — published 2026-12-02.
