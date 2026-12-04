@@ -2,4 +2,4 @@
 
 See [`today.md`](today.md) for the full daily summary.
 
-**Latest post:** "[Best Golf Shoes for Beginners in 2026](_posts/2026-12-03-best-golf-shoes-for-beginners.md)" — published 2026-12-03.
+**Latest post:** "[Best Foam Rollers for Muscle Recovery in 2026](_posts/2026-12-04-best-foam-rollers-for-muscle-recovery.md)" — published 2026-12-04.
