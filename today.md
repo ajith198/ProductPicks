@@ -1,19 +1,19 @@
-# Today — 2026-12-08
+# Today — 2026-12-09
 
 ## New post
 
-1. "[Best Portable Jump Starters for Cold Weather in 2026](/outdoor-recreation/buying-guides/best-portable-jump-starters-for-cold-weather/)" (Outdoor & Recreation / Jump Starters — new subcategory)
+1. "[Best Dartboards for Home Game Rooms in 2026](/sports/buying-guides/best-dartboards-for-home-game-rooms/)" (Sports / Darts — new subcategory)
 
-Timely for winter dead-battery season and a natural companion to the existing Portable Power Stations subcategory, but a distinct product (built for one short high-current burst, not sustained device charging). The post explains the thing that trips people up most: advertised peak-amp ratings are measured in ideal lab conditions and can overstate real cold-weather output significantly, while cold simultaneously saps both the car's starting battery (an estimated ~35% power loss at 32°F, ~60% at 0°F) and the jump starter's own lithium cell (~20-30% capacity loss near freezing) — so a unit that works fine in October can struggle in January unless it's specifically built/tested for cold starts. It also covers sizing by engine type/size and basic safety features (reverse-polarity protection, spark-proof clamps). Picks span the AVAPOW A58 (~$60) as the cheapest trustworthy budget option, the NOCO Boost Plus GB40 (~$60-125 depending on sales) as the most broadly recommended pick for sedans/small SUVs, the GOOLOO GP4000 (~$100) for its cold-start preheat function, the NOCO Boost HD GB70 (~$200) for trucks/large engines, and the Hulkman Alpha85S (~$250) as the premium cold-weather pick. All prices are approximate and caveated — sourced from current retailer listings and price-tracking tools, not fabricated, and flagged as volatile with seasonal sales.
+A low-cost, low-footprint game-room category that fits naturally alongside the site's existing fitness/recreation equipment posts without overlapping any of them. The post's core job is steering readers to the one decision that actually matters before they buy anything: bristle (sisal) boards are built for steel-tip darts and electronic boards are built for soft-tip darts, and using the wrong dart type on either ruins the board. It also explains why sisal fiber density (not price alone) determines how long a bristle board lasts, what "staple-free" construction does for bounce-outs, and when a wooden cabinet surround is worth the extra cost versus a board-only setup. Picks span the Viper Shot King (~$50-100) as the budget steel-tip entry point, the Winmau Blade 6 (~$80-120) as the "buy once" bristle board used in professional darts broadcasts, the Viper 800 (~$120-180) as the best all-around electronic board for households with kids or casual guests, the Franklin Sports Electronic (under ~$100) as a budget family-friendly option, and the Winmau Blade 6 Cabinet Set (~$180-220) for anyone who wants wall protection built in. All prices are approximate and caveated — sourced from current retailer listings (mainly Walmart and eBay, since Amazon-specific pricing wasn't available in search results today), not fabricated, and flagged as variable with bundling and seasonal sales.
 
 ## Post count
 
-**164** posts published in `_posts/`.
+**165** posts published in `_posts/`.
 
 ## Outstanding one-time human steps
 
 1. **Enable GitHub Pages, if not already done.** Settings → Pages → Source: "Deploy from a branch" → `main` → `/root`. Can't be done by the automation.
-2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now (164) — both applications require identity/tax information only you can provide.
+2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now (165) — both applications require identity/tax information only you can provide.
 3. **No Amazon Associates tracking ID yet.** All affiliate links still use the placeholder `AMAZON_AFFILIATE_LINK_PLACEHOLDER` (see `config/affiliate.md`). Once approved, add your real tracking ID there and future posts will pick it up automatically — old posts won't be retroactively edited. This reminder will stop once you confirm approval and set a real ID.
 
-Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run opened a new Outdoor & Recreation subcategory (Jump Starters) that pairs naturally with the existing Portable Power Stations subcategory without duplicating it.
+Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run opened a new Sports subcategory (Darts) that's distinct from all existing racquet/ball-sport subcategories and fits the site's low-cost game-room/home-recreation range.
