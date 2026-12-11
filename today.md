@@ -1,19 +1,19 @@
-# Today — 2026-12-10
+# Today — 2026-12-11
 
 ## New post
 
-1. "[Best Pool Cue Sticks for Beginners in 2026](/sports/buying-guides/best-pool-cue-sticks-for-beginners/)" (Sports / Billiards — new subcategory)
+1. "[Best Running Hydration Belts for Beginners in 2026](/sports/buying-guides/best-running-hydration-belts-for-beginners/)" (Sports / Running)
 
-Another low-cost, game-room-adjacent category (pairs naturally with yesterday's dartboard post) that's never been covered before. The post's core job is steering a first-time buyer through the handful of specs that actually matter: picking a 58-inch two-piece cue in the 18-21 oz weight range (19-20 oz as the safe default), understanding tip size/material as a wear part rather than a one-time choice, why cheap maple shafts warp and how storage prevents it, and why low-deflection carbon-fiber shafts are a real upgrade but one that matters more once fundamentals are solid than on day one. Picks span the AKLOT set of 4 (~$60-90) as the budget multi-cue option for households with more than one player, the Viking Valhalla VA101 (~$110-170) as a single quality maple cue with a warranty, the CUESOUL Rockin Series starter kit as a bundled cue-plus-case-and-accessories option, and a Predator-style low-deflection carbon cue ($300+) flagged explicitly as a later upgrade rather than a beginner buy. All prices are approximate and sourced from current Walmart/eBay listings (Viking Valhalla pricing) and general market research (AKLOT, CUESOUL) since exact current Amazon prices weren't confirmable in search results today — caveated accordingly and flagged as variable with bundling.
+This fills a gap in the existing Running subcategory, which already had shoes and GPS watches but no hydration/carry gear. The post's core job is steering a first-time buyer through the one thing that makes or breaks belt satisfaction — bounce control — then splitting the decision into storage-only belts (for shorter runs or routes with water access) versus bottle-carrying belts (for longer training), plus the hard-flask-vs-soft-flask trade-off and sizing by actual waist measurement rather than pants size. Picks span the SPIbelt Large Pocket (~$25-30) as the no-water storage-only option, the Fitletic Hydra 16 (~$40-48) as a two-bottle no-bounce entry point, the Nathan TrailMix Plus 3.0 (~$50-65) as the single-insulated-bottle upgrade for longer runs, and the Amphipod Hydraform handheld bottle (~$20-40) flagged as a belt-free alternative for runners who never get along with anything around their waist. All prices are approximate ranges gathered from retailer listings during research (REI, Running Warehouse, Fit2Run, Walmart, Academy, etc.) since exact current Amazon prices weren't directly confirmable in search results today — caveated in the post and flagged as variable with sales.
 
 ## Post count
 
-**166** posts published in `_posts/`.
+**167** posts published in `_posts/`.
 
 ## Outstanding one-time human steps
 
 1. **Enable GitHub Pages, if not already done.** Settings → Pages → Source: "Deploy from a branch" → `main` → `/root`. Can't be done by the automation.
-2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now (166) — both applications require identity/tax information only you can provide.
+2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now (167) — both applications require identity/tax information only you can provide.
 3. **No Amazon Associates tracking ID yet.** All affiliate links still use the placeholder `AMAZON_AFFILIATE_LINK_PLACEHOLDER` (see `config/affiliate.md`). Once approved, add your real tracking ID there and future posts will pick it up automatically — old posts won't be retroactively edited. This reminder will stop once you confirm approval and set a real ID.
 
-Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run opened a new Sports subcategory (Billiards) distinct from all existing racquet/ball-sport subcategories, continuing the home game-room cluster started with darts.
+Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run filled a long-standing gap in the Running subcategory (hydration/carry gear) rather than opening a new subcategory.
