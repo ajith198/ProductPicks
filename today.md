@@ -1,19 +1,19 @@
-# Today — 2026-12-12
+# Today — 2026-12-13
 
 ## New post
 
-1. "[Best Climbing Chalk and Chalk Bags for Beginners in 2026](/climbing/buying-guides/best-climbing-chalk-and-chalk-bags-for-beginners/)" (Sports / Climbing)
+1. "[Best Ski Gloves and Mittens for Beginners in 2026](/skiing-snowboarding/buying-guides/best-ski-gloves-and-mittens-for-beginners/)" (Sports / Skiing & Snowboarding)
 
-This fills a gap in the existing Climbing subcategory, which already had shoes and harnesses covered but nothing on chalk — the cheapest but most-asked-about piece of gear. The post's core job is untangling three genuinely different products sold as "climbing chalk" (loose, liquid, block), explaining why a growing number of gyms now restrict or ban loose-chalk dust, and the chalk-bag-vs-chalk-bucket mismatch beginners commonly make (clip-on bag for sport/trad, free-standing bucket for bouldering). Picks span the Sukoa Sports Chalk Bag (~$15) as the budget bag, the Black Diamond Mojo Chalk Bag (~$18-24) as the buy-once step-up, Metolius Super Chalk (~$0.80/oz) as budget loose chalk, Black Diamond White Gold (~$1.80-2/oz) as the balanced everyday loose chalk, Black Diamond ECO Gold Liquid Chalk (~$14-18) for dust-restricted gyms, and the Metolius Super Chalk Eco Ball (~$5) as a cheap refillable add-on to cut mess. All prices are approximate, gathered from REI, Backcountry, GearX, and MEC listings during research, and caveated in the post as subject to change.
+This fills another gap in the Skiing & Snowboarding subcategory, which already covers boots, jackets, pants, goggles, and snowboards but had nothing on gloves or mittens — a seasonally timely pick given it's mid-December. The post's core job is explaining the glove-vs-mitten-vs-lobster-claw warmth/dexterity trade-off, gauntlet vs. undercuff cuffs, and why "waterproof" (a true membrane) matters more than "water-resistant" (a DWR coating) for a beginner who's going to be falling in snow regularly. Picks span the OutdoorMaster Waterproof Gloves (~$35-45) and OutdoorMaster Mittens (~$30-35) as true entry-level options, the Gordini GTX Storm (~$75) as OutdoorGearLab's top budget-value pick for durability, The North Face Montana (~$65-70) as the widely-recommended buy-once resort glove, and the Hestra Army Leather Heli (~$150-185) flagged as an aspirational upgrade rather than a first purchase. All prices are approximate, gathered from REI, OutdoorGearLab, GearJunkie, and brand listings during research, and caveated in the post as subject to change.
 
 ## Post count
 
-**168** posts published in `_posts/`.
+**169** posts published in `_posts/`.
 
 ## Outstanding one-time human steps
 
 1. **Enable GitHub Pages, if not already done.** Settings → Pages → Source: "Deploy from a branch" → `main` → `/root`. Can't be done by the automation.
-2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now (168) — both applications require identity/tax information only you can provide.
+2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now (169) — both applications require identity/tax information only you can provide.
 3. **No Amazon Associates tracking ID yet.** All affiliate links still use the placeholder `AMAZON_AFFILIATE_LINK_PLACEHOLDER` (see `config/affiliate.md`). Once approved, add your real tracking ID there and future posts will pick it up automatically — old posts won't be retroactively edited. This reminder will stop once you confirm approval and set a real ID.
 
-Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run filled a long-standing gap in the Climbing subcategory (chalk/chalk bags) rather than opening a new subcategory.
+Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run filled a long-standing gap in the Skiing & Snowboarding subcategory (gloves/mittens) rather than opening a new subcategory.
