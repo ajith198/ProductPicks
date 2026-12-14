@@ -2,4 +2,4 @@
 
 See [`today.md`](today.md) for the full daily summary.
 
-**Latest post:** "[Best Ski Gloves and Mittens for Beginners in 2026](_posts/2026-12-13-best-ski-gloves-and-mittens-for-beginners.md)" — published 2026-12-13.
+**Latest post:** "[Best Ski Helmets for Beginners in 2026](_posts/2026-12-14-best-ski-helmets-for-beginners.md)" — published 2026-12-14.
