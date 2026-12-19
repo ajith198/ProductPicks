@@ -1,5 +1,1 @@
-# Today's update
-
-See [`today.md`](today.md) for the full daily summary.
-
-**Latest post:** "[Best Knife Sharpeners for Home Cooks in 2026](_posts/2026-12-18-best-knife-sharpeners-for-home-cooks.md)" — published 2026-12-18.
+See [today's post and update log](today.md) for 2026-12-19: new post "Best Food Dehydrators for Beginners in 2026" (175 posts total).
