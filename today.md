@@ -1,19 +1,19 @@
-# Today — 2026-12-25
+# Today — 2026-12-26
 
 ## New post
 
-1. "[Best Badminton Shoes for Indoor Court Players in 2026](/sports/buying-guides/best-badminton-shoes-for-indoor-court-players/)" (Sports / Badminton)
+1. "[Best Golf Gloves for Beginners in 2026](/sports/buying-guides/best-golf-gloves-for-beginners/)" (Sports / Golf)
 
-Badminton already had racquet and shuttlecock posts, but no footwear post despite shoes being one of the more search-worthy, higher-ticket items in the category. The key buyer-education points are the non-marking gum rubber outsole (vs. a running shoe's outsole), lateral/multi-directional stability for lunging to all four corners of the court, and sizing quirks specific to Yonex and Victor. Picks span the budget-friendly Yonex Power Cushion 39 (~$70), the popular club-level Yonex Power Cushion 65 Z3 (~$115-160), Victor's A362 and A610 (~$70-120, runs small), and Li-Ning's Ranger Force (~$135-140) as a fit alternative to Yonex. All prices are approximate figures found during research, caveated in the post as subject to change.
+Golf already had rangefinders, club sets, balls, bags, putters, and shoes covered, but no glove post — a cheap, frequently-replaced item that's still a common early search ("best golf glove for beginners"). The key buyer-education points are the cabretta leather vs. synthetic trade-off (feel/durability vs. cost/wet-weather performance), sizing inconsistency between brands, which hand to wear it on, and all-weather/rain-specific options. Picks span the budget-friendly Clinch Tactile and FootJoy WeatherSof (~$13-20), the wet-weather-strong Callaway Weather Spann (~$14-17), the step-up cabretta FootJoy StaSof (~$20-25), and the dedicated FootJoy RainGrip for wet rounds. All prices are approximate figures found during research, caveated in the post as subject to change.
 
 ## Post count
 
-**181** posts published in `_posts/`.
+**182** posts published in `_posts/`.
 
 ## Outstanding one-time human steps
 
 1. **Enable GitHub Pages, if not already done.** Settings → Pages → Source: "Deploy from a branch" → `main` → `/root`. Can't be done by the automation (and can't be verified from here — the GitHub API path for repo Pages settings isn't reachable from this session).
-2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now (181) — both applications require identity/tax information only you can provide.
+2. **Apply for Amazon Associates and Google AdSense, if you haven't yet.** The site is well past 100 posts now (182) — both applications require identity/tax information only you can provide.
 3. **No Amazon Associates tracking ID yet.** All affiliate links still use the placeholder `AMAZON_AFFILIATE_LINK_PLACEHOLDER` (see `config/affiliate.md`). Once approved, add your real tracking ID there and future posts will pick it up automatically — old posts won't be retroactively edited. This reminder will stop once you confirm approval and set a real ID.
 
-Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run filled an under-covered gap in the Badminton subcategory (shoes) rather than starting a new category.
+Next runs should keep adding new buyer-intent posts spread across categories per `categories.md`, and keep `content-log.md` up to date to avoid repeating subtopics. Today's run filled an under-covered gap in the Golf subcategory (gloves) rather than starting a new category.

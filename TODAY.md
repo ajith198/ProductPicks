@@ -1,1 +1,1 @@
-See [today's post and update log](today.md) for 2026-12-25: new post "Best Badminton Shoes for Indoor Court Players in 2026" (181 posts total).
+See [today's post and update log](today.md) for 2026-12-26: new post "Best Golf Gloves for Beginners in 2026" (182 posts total).
