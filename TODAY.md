@@ -1,1 +1,1 @@
-See [today's post and update log](today.md) for 2026-12-27: new post "Best Cornhole Sets for Backyard Game Nights in 2026" (183 posts total).
+See [today's post and update log](today.md) for 2026-12-28: new post "Best Bowling Shoes for Beginners in 2026" (184 posts total).
