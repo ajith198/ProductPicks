@@ -1,1 +1,1 @@
-See [today's post and update log](today.md) for 2026-12-30: new post "Best Kayak Paddles for Beginners in 2026" (186 posts total).
+See [today's post and update log](today.md) for 2026-12-31: new post "Best Tennis Overgrips for Grip and Sweat Control in 2026" (187 posts total).
